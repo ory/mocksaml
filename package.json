@@ -32,7 +32,7 @@
     "eslint-config-prettier": "10.2.0",
     "node-mocks-http": "1.18.1",
     "postcss": "8.5.35",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "0.8.1",
     "release-it": "21.2.0",
     "tailwindcss": "4.3.5",
